@@ -624,6 +624,7 @@ Rstudio2020 https://rstudio-conf-2020.github.io/what-they-forgot/
 * [Top 8 resources for learning data analysis with pandas](http://www.dataschool.io/best-python-pandas-resources/)
 * [Jupyter Notebooks for the Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook)
 * [kite](https://kite.com/)The smart copilot for programmers. works with atom, sublime, vim and emacs!
+* [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) Personal genome analysis toolkit with Python scripts analyzing raw DNA data (23andMe/AncestryDNA format) across 17 categories (ancestry, health risks, nutrition, pharmacogenomics, etc.) and generating a terminal-style single-page HTML visualization.
 
 ### machine learning
 
